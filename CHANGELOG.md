@@ -4,6 +4,7 @@
 
 ### Changed
 
+- [BREAKING] Updated `windows` dependency to `0.101`
 - Increased MSRV to `1.85`
 
 ## [0.9.0] - 2025-09-14
